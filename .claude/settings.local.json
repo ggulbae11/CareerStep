@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(Copy-Item \"C:\\\\CareerStep\\\\data\\\\sample_jobs.json\" \"C:\\\\CareerStep\\\\frontend\\\\public\\\\sample_jobs.json\")",
-      "Bash(cp /mnt/c/CareerStep/data/sample_jobs.json /mnt/c/CareerStep/frontend/public/sample_jobs.json 2>/dev/null || true)",
-      "PowerShell(Copy-Item \"C:\\\\CareerStep\\\\data\\\\sample_jobs.json\" \"C:\\\\CareerStep\\\\frontend\\\\public\\\\sample_jobs.json\" -Force)"
-    ]
-  }
-}
